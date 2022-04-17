@@ -216,7 +216,7 @@ In our experiments, the interaction model provides slightly better performance, 
 
 ## 5. Output
 
-LmTag output files have following infomation
+LmTag output files have the following infomation
 
 | Name      | Description |
 | ----------- | ----------- |
@@ -226,7 +226,7 @@ LmTag output files have following infomation
 | sum_score | sum of impuation score - used for weighting in tag SNP selection|
 | degree | degree of tag SNP in the graph|
 | effect_score | effect score of tag SNP|
-| flag | source of tag SNP - it can be normal, vip (from vip list), excluded (from excluded list)|
+| flag | source of tag SNP - it can be normal, vip (from vip list), excluded (from the excluded list)|
 | tagged_pos | positions of tagged SNPs |
 
 
